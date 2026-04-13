@@ -1,0 +1,13 @@
+{
+    "workbench.editor.decorations.colors": false,
+    "workbench.editor.restoreViewState": false,
+    "workbench.editor.autoLockGroups": {
+        "default": true,
+        "terminalEditor": false
+    },
+    "workbench.editor.customLabels.enabled": true,
+    "workbench.editor.languageDetection": false,
+    "workbench.editor.languageDetectionHints": {
+        "notebookEditors": false
+    }
+}
